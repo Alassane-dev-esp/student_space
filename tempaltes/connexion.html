@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Ajout d'un équipement</title>
+</head>
+<body>
+    <h2>BIENVENUE DANS NOTRE PLATFORM </h2>
+
+    <form action="ajouter.php" method="post" enctype="multipart/form-data">
+        <label for="nom" class="l1">Nom :</label>
+        <input type="text" id="nom" name="nom" class="i1">
+        <br>
+
+        <label for="type" class="l2">prenom :</label>
+        <input type="text" id="type" name="prenom" class="i1">
+        <br>
+
+        <label for="mail" class="l3">mail:</label>
+        <input type="email" id="adresse_ip" name="mail" class="i3">
+        <br>
+
+        <label for="mot de passe" class="l4">mot de passe :</label>
+        <input type="password" id="site" name="site" class="i4">
+        <br>
+        <label for="profil" class="l5">photo de profil</label>
+        <input type="file" name="profil" class="i5" >
+        <input type="submit" value="S'inscrire " class="i6">
+        <input type="submit" value="se connecter" class="i7">
+    </form>
+
+</body>
+</html>
