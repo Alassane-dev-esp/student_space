@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    /* Dégradé très progressif */
+    background:
+        linear-gradient(to right,
+            rgba(255, 255, 255, 0) 20%,
+            rgba(255, 255, 255, 0.04) 28%,
+            rgba(255, 255, 255, 0.12) 36%,
+            rgba(255, 255, 255, 0.26) 44%,
+            rgba(255, 255, 255, 0.45) 52%,
+            rgba(255, 255, 255, 0.64) 60%,
+            rgba(255, 255, 255, 0.80) 68%,
+            rgba(255, 255, 255, 0.91) 76%,
+            rgba(255, 255, 255, 0.97) 85%,
+            #ffffff 96%),
+        url("../im/inscription.png") no-repeat left center / cover fixed;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 40px 6%;
+}
+
+h1,
+h2,
+form {
+    width: clamp(320px, 38vw, 640px);
+    max-width: 100%;
+}
+
+h1,
+h2 {
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.8rem;
+    color: #1e3a5f;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form br {
+    display: none;
+}
+
+label {
+    display: block;
+    margin: 22px 0 8px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1e3a5f;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 18px 20px;
+    border: 2px solid #c5ceda;
+    border-radius: 12px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 1.35rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+}
+
+input[type="submit"],
+button,
+a.i7 {
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    padding: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #2563eb;
+    color: #fff;
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover,
+button:hover,
+a.i7:hover {
+    background: #1d4ed8;
+}
+
+/* Petits écrans */
+@media (max-width: 900px) {
+    body {
+        background:
+            linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+            url("../im/inscription.png") no-repeat center / cover fixed;
+        align-items: center;
+    }
+}
